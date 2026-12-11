@@ -1,0 +1,47 @@
+Section,Item,Sales,Profit,Profit_Margin,Units_Sold,Avg_Units_per_Order,R2_Test,R2_CV,MAE,RMSE,Notes
+Overall KPIs,Total,118726350.26,16893702.26,0.1423,1125806.0,1608.3,,,,,"700 orders, Sep 2013 - Dec 2014"
+By Segment,Government,52504260.67,11388173.17,0.2169,470673.5,1568.9,,,,,
+By Segment,Small Business,42427918.5,4143168.5,0.0977,153139.0,1531.4,,,,,
+By Segment,Enterprise,19611694.38,-614545.62,-0.0313,168552.0,1685.5,,,,,
+By Segment,Midmarket,2381883.08,660103.07,0.2771,172178.0,1721.8,,,,,
+By Segment,Channel Partners,1800593.64,1316803.14,0.7313,161263.5,1612.6,,,,,
+By Product,Paseo,33011143.95,4797437.95,0.1453,338239.5,1674.5,,,,,
+By Product,VTT,20511921.02,3034608.02,0.1479,168783.0,1548.5,,,,,
+By Product,Velo,18250059.46,2305992.46,0.1264,162424.5,1490.1,,,,,
+By Product,Amarilla,17747116.06,2814104.06,0.1586,155315.0,1652.3,,,,,
+By Product,Montana,15390801.88,2114754.88,0.1374,154198.0,1658.0,,,,,
+By Product,Carretera,13815307.88,1826804.88,0.1322,146846.0,1579.0,,,,,
+By Country,United States of America,25029830.16,2995540.66,0.1197,232627.5,1661.6,,,,,
+By Country,Canada,24887654.88,3529228.88,0.1418,247428.5,1767.3,,,,,
+By Country,France,24354172.28,3781020.78,0.1553,240931.0,1720.9,,,,,
+By Country,Germany,23505340.82,3680388.82,0.1566,201494.0,1439.2,,,,,
+By Country,Mexico,20949352.11,2907523.11,0.1388,203325.0,1452.3,,,,,
+By Discount Band,None,7943654.0,1736455.0,0.2186,86163.5,1625.7,,,,,
+By Discount Band,Low,34629778.7,6188857.7,0.1787,261858.5,1636.6,,,,,
+By Discount Band,Medium,38780430.84,5579522.84,0.1439,379698.5,1569.0,,,,,
+By Discount Band,High,37372486.72,3388866.72,0.0907,398085.5,1624.8,,,,,
+Monthly Trend,2013-09,4484000.03,763603.03,0.1703,50601.0,1445.7,,,,,
+Monthly Trend,2013-10,9295611.1,1657795.1,0.1783,95622.0,1366.0,,,,,
+Monthly Trend,2013-11,7267203.3,765502.3,0.1053,65481.0,1870.9,,,,,
+Monthly Trend,2013-12,5368441.08,691564.08,0.1288,52970.0,1513.4,,,,,
+Monthly Trend,2014-01,6607761.68,814028.68,0.1232,67835.5,1938.2,,,,,
+Monthly Trend,2014-02,7297531.39,1148547.39,0.1574,55115.0,1574.7,,,,,
+Monthly Trend,2014-03,5586859.87,669866.87,0.1199,53420.0,1526.3,,,,,
+Monthly Trend,2014-04,6964775.07,929984.57,0.1335,78886.5,2253.9,,,,,
+Monthly Trend,2014-05,6210211.06,828640.06,0.1334,51771.0,1479.2,,,,,
+Monthly Trend,2014-06,9518893.82,1473753.82,0.1548,103302.0,1475.7,,,,,
+Monthly Trend,2014-07,8102920.18,923865.68,0.114,69349.0,1981.4,,,,,
+Monthly Trend,2014-08,5864622.42,791066.42,0.1349,60705.0,1734.4,,,,,
+Monthly Trend,2014-09,6398697.24,1023132.24,0.1599,57280.0,1636.6,,,,,
+Monthly Trend,2014-10,12375819.92,1781985.92,0.144,105482.0,1506.9,,,,,
+Monthly Trend,2014-11,5384214.2,604600.2,0.1123,55650.0,1590.0,,,,,
+Monthly Trend,2014-12,11998787.9,2025765.9,0.1688,102336.0,1461.9,,,,,
+Regression Model (target: Sales),Linear Regression (raw),,,,,,0.764,0.785,82876.544,114244.401,
+Regression Model (target: Sales),Random Forest (raw),,,,,,0.985,0.991,10978.334,29203.384,
+Regression Model (target: Sales),Linear Regression + Expected Sales,,,,,,1.0,1.0,2314.978,4044.518,
+Insights & Recommendations,Enterprise loses money,,,,,,,,,,Price $125 vs unit cost $120; 58 of 100 orders loss-making (Medium/High discounts). Action: raise price or cap discounts at Low.
+Insights & Recommendations,Discounts do not buy volume,,,,,,,,,,"Avg units/order ~1,600 in every band; margin falls from 21.9% (None) to 9.1% (High). Action: tighten discount approvals."
+Insights & Recommendations,Government & Small Business drive revenue,,,,,,,,,,~80% of sales. Action: protect and grow.
+Insights & Recommendations,Channel Partners,,,,,,,,,,73% margin on ~1.5% of sales. Action: invest to grow.
+Insights & Recommendations,Paseo top product,,,,,,,,,,"~28% of sales, highest profit. Countries balanced (~18-21% each)."
+Insights & Recommendations,Q4 seasonality,,,,,,,,,,Oct and Dec 2014 peaks. Action: plan inventory/promotions. 2013 has only Sep-Dec.
